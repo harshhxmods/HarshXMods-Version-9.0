@@ -1,0 +1,8 @@
+[
+  {
+    "key": "REPLACE_WITH_YOUR_SHARED_KEY",
+    "expiry": "31-12-2027",
+    "max_devices": 5,
+    "allow_offline": true
+  }
+]
